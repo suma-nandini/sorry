@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I'm Sorry</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f6d8ff, #c7e9ff);
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+/* Floating blur circles */
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.5;
+  animation: float 8s ease-in-out infinite alternate;
+}
+
+.circle1 {
+  width: 300px;
+  height: 300px;
+  background: #ff9ad5;
+  top: -80px;
+  left: -80px;
+}
+
+.circle2 {
+  width: 350px;
+  height: 350px;
+  background: #8ecbff;
+  bottom: -100px;
+  right: -100px;
+}
+
+@keyframes float {
+  from { transform: translateY(0px); }
+  to { transform: translateY(40px); }
+}
+
+/* Card */
+.card {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(20px);
+  padding: 50px 70px;
+  border-radius: 30px;
+  width: 75%;
+  max-width: 900px;
+  max-height: 85vh;
+  overflow-y: auto;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  animation: fadeIn 1.5s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #d63384;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+/* Reasons */
+.reason {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.6);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reason:hover {
+  transform: translateY(-4px);
+  background: rgba(255,255,255,0.9);
+}
+
+/* Hidden message */
+.final-message {
+  margin-top: 20px;
+  opacity: 0;
+  transition: 0.6s;
+  color: #333;
+}
+
+.show {
+  opacity: 1;
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  background: #d63384;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin: 20px 0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: 0.4s ease;
+}
+
+.profile-img:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+</style>
+</head>
+
+<body>
+
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
+
+<div class="card">
+  <h1>I’m Truly Sorry Pravin Sir</h1>
+  <p class="subtitle">
+    Not dramatic. Not exaggerated.  
+    Really mean it..
+  </p>
+
+ <img src="hisphoto.jpg" class="profile-img">
+
+<div class="reason">Agreed I am drama queen,But bear me this time 😂 </div>
+  <div class="reason">Okay you chose other girl over me, so what? I should not spoke with you that day like that.sare naku burra ledu aythe person ni wrong ga teesukovala!I provoked you 2 times but still you were patient enough with me .Never lost your temper with me.Had it been any other man he would have definately done that .</div>
+<div class="reason">No matter you call me a fool,I am right in your regard.and truly sorry for giving you peculiar names.Too complicated to understand you but I nailed it.</div>
+    <div class="reason">You care deeply, even when you don’t show it.</div>
+    <div class="reason">Not like I dont have self respect..You matter to me more than my pride.</div>
+
+  <button onclick="reveal()">If you’re still here… click this</button>
+
+  <div id="message" class="final-message">
+    <p>
+      You are good in your own way.Never can be compared to others.And no matter how many say wrong on you I would just say I know who he is ...I felt no matter people feel wrong about me you know me completely kadha..
+    </p>
+  </div>
+</div>
+
+<script>
+function reveal() {
+  document.getElementById("message").classList.add("show");
+}
+</script>
+
+</body>
+</html>
